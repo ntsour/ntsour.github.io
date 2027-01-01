@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found</title>
+<script>
+  // Addresses are case sensitive here. Send /everypods/mac, /EveryPods/Mac and similar to the real page.
+  var m = location.pathname.match(/^\/everypods\/(mac|windows|help|privacy)\/?$/i);
+  var to = m && '/Everypods/' + m[1].toLowerCase() + '/';
+  if (to && to !== location.pathname) location.replace(to);
+</script>
+</head>
+<body>
+<h1>Page not found</h1>
+<p><a href="/Everypods/mac/">EveryPods for Mac</a> · <a href="/Everypods/windows/">EveryPods for Windows</a> · <a href="/Everypods/help/">Help</a></p>
+</body>
+</html>
